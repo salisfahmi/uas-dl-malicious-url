@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "sample_size": 60000,
+  "_sample_size_note": "Set to null to use the full deduplicated dataset (~641k URLs).",
+  "max_len": 200,
+  "splits": {
+    "train": 0.70,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "training": {
+    "batch_size": 256,
+    "epochs": 15,
+    "learning_rate": 0.001,
+    "early_stopping_patience": 3,
+    "use_class_weight": true
+  },
+  "model": {
+    "embedding_dim": 64,
+    "conv_filters": 128,
+    "conv_kernel_size": 5,
+    "conv2_kernel_size": 3,
+    "gru_units": 64,
+    "dense_units": 64,
+    "dropout_rate": 0.3
+  },
+  "baseline": {
+    "ngram_range": [3, 5],
+    "max_features": 30000,
+    "max_iter": 1000
+  }
+}

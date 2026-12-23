@@ -1,0 +1,26 @@
+# Dataset files (do not commit raw datasets if large or restricted)
+data/raw/
+data/*.csv
+data/*.zip
+
+# Secrets & credentials
+kaggle.json
+.env
+*.pem
+*.key
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
