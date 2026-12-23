@@ -1,0 +1,22 @@
+{
+  "timestamp_utc": "2026-12-23T08:37:32.089931+00:00",
+  "seed": 42,
+  "sample_size": 60000,
+  "max_len": 200,
+  "tensorflow_version": "2.22.0",
+  "sklearn_version": "1.6.1",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.2.3",
+  "gpus": [
+    "/physical_device:GPU:0"
+  ],
+  "vocab_size": 257,
+  "raw_count": 651191,
+  "dedup_count": 641119,
+  "working_count": 60000,
+  "split_sizes": {
+    "train": 42000,
+    "val": 9000,
+    "test": 9000
+  }
+}
