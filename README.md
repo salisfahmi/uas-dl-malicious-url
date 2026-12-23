@@ -112,5 +112,5 @@ uas-dl-malicious-url/
 
 ## 6. Lisensi & Sitasi
 - **Lisensi Kode:** [MIT License](LICENSE)
-- **Zenodo DOI:** `[TBD — isi dengan DOI Zenodo setelah record diterbitkan]`
-- **Release:** `v1.0-uas`
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25559967
+- **Release:** v1.0-uas
